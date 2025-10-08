@@ -28,7 +28,7 @@ This project showcases handmade art and craft products dynamically using JavaScr
 🖼️ Screenshot
 
 Below is a preview of the Art & Craft Store webpage:
-![Quotes and Modal Screenshot](screenshot1.png)
+![Quotes and Modal Screenshot](Screenshot1.png)
 
 💡 Future Enhancements
 
